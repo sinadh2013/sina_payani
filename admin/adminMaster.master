@@ -214,8 +214,8 @@
                     <a class="navbar-brand" href="Default.aspx">sinadhAdmin</a>
                 </div>
                 <div class="navbar-actions">
-                    <a class="nav-btn-home" href="Default.aspx">🏠 خانه</a>
-                    <a class="nav-btn-user" href="../uzersSina/Default.aspx">🛍 بخش کاربری</a>
+                    <a class="nav-btn-home" href="Default.aspx">خانه</a>
+                    <a class="nav-btn-user" href="../uzersSina/Default.aspx">بخش کاربری</a>
                 </div>
             </div>
         </nav>
@@ -231,22 +231,22 @@
                 <button type="button" class="tools-close-btn" onclick="toggleToolsPanel(false)">×</button>
             </div>
             <div class="tools-panel-body">
-                <a class="tool-btn" href="brands.aspx">🏷 مدیریت برند و محصولات</a>
-                <a class="tool-btn" href="pinnedProductsAdmin.aspx">📌 محصولات پین‌شده</a>
-                <a class="tool-btn" href="priceSourcesAdmin.aspx">💱 منابع قیمت</a>
-                <a class="tool-btn" href="createUzer.aspx">➕ اضافه کردن کاربر</a>
-                <a class="tool-btn" href="Alluzers.aspx">👥 تمامی کاربران</a>
-                <a class="tool-btn" href="login.aspx">🔑 ورود کاربر</a>
-                <a class="tool-btn" href="addRole.aspx">🛡 ساخت رول</a>
-                <a class="tool-btn" href="roleEditing.aspx">⚙ مدیریت رول‌ها</a>
-                <a class="tool-btn" href="userProfilesAdmin.aspx">📇 پروفایل کاربران</a>
-                <a class="tool-btn" href="addressesAdmin.aspx">📍 مکان‌های کاربران</a>
-                <a class="tool-btn" href="customFieldsAdmin.aspx">🧩 فیلدهای دلخواه پروفایل</a>
-                <a class="tool-btn" href="ordersAdmin.aspx">🧾 سفارش‌ها</a>
-                <a class="tool-btn" href="bannersAdmin.aspx">🖼 بنر</a>
-                <a class="tool-btn" href="siteSettingsAdmin.aspx">✏ ادیت هدر و فوتر</a>
-                <a class="tool-btn" href="homeSectionsAdmin.aspx">🏗 ادیت صفحه‌ی اصلی</a>
-                <a class="tool-btn" href="statsAdmin.aspx">📊 آمار و گزارش‌ها</a>
+                <a class="tool-btn" href="brands.aspx"> مدیریت برند و محصولات</a>
+                <a class="tool-btn" href="pinnedProductsAdmin.aspx"> محصولات پین‌شده</a>
+                <a class="tool-btn" href="priceSourcesAdmin.aspx">منابع قیمت</a>
+                <a class="tool-btn" href="createUzer.aspx"> اضافه کردن کاربر</a>
+                <a class="tool-btn" href="Alluzers.aspx"> تمامی کاربران</a>
+                <a class="tool-btn" href="login.aspx"> ورود کاربر</a>
+                <a class="tool-btn" href="addRole.aspx"> ساخت رول</a>
+                <a class="tool-btn" href="roleEditing.aspx"> مدیریت رول‌ها</a>
+                <a class="tool-btn" href="userProfilesAdmin.aspx"> پروفایل کاربران</a>
+                <a class="tool-btn" href="addressesAdmin.aspx"> مکان‌های کاربران</a>
+                <a class="tool-btn" href="customFieldsAdmin.aspx"> فیلدهای دلخواه پروفایل</a>
+                <a class="tool-btn" href="ordersAdmin.aspx">سفارش‌ها</a>
+                <a class="tool-btn" href="bannersAdmin.aspx"> بنر</a>
+                <a class="tool-btn" href="siteSettingsAdmin.aspx"> ادیت هدر و فوتر</a>
+                <a class="tool-btn" href="homeSectionsAdmin.aspx"> ادیت صفحه‌ی اصلی</a>
+                <a class="tool-btn" href="statsAdmin.aspx">آمار و گزارش‌ها</a>
             </div>
         </div>
         <% } %>
