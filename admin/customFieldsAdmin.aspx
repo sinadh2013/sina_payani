@@ -136,7 +136,7 @@
             <asp:Label ID="LabelMsg" runat="server" CssClass="msg-box" Visible="false"></asp:Label>
 
             <div class="add-field-form">
-                <asp:TextBox ID="TextBoxNewLabel" runat="server" placeholder="عنوان فیلد جدید (مثلاً: کد پستی)"></asp:TextBox>
+                <asp:TextBox ID="TextBoxNewLabel" runat="server" placeholder="عنوان فیلد"></asp:TextBox>
                 <asp:DropDownList ID="DropDownListNewType" runat="server">
                     <asp:ListItem Text="تک‌خطی" Value="text"></asp:ListItem>
                     <asp:ListItem Text="چندخطی" Value="textarea"></asp:ListItem>

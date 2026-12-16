@@ -514,8 +514,6 @@
                 <h3>مدیریت بنرهای صفحه‌ی اصلی</h3>
             </div>
 
-            <div class="size-hint">سایز مجاز بنر دقیقاً <b>1200 × 400</b> پیکسل است. پسوند مجاز: JPG، JPEG، PNG، WEBP. اگه سایز عکست فرق داشته باشه، خودکار پنجره‌ی برش باز می‌شه.</div>
-
             <asp:Label ID="LabelMsg" runat="server" CssClass="msg-box" Visible="false"></asp:Label>
 
             <div class="add-banner-form">

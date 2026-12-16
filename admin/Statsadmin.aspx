@@ -26,7 +26,7 @@
 <asp:Content ID="Content2" ContentPlaceHolderID="ContentPlaceHolder1" Runat="Server">
     <div class="container-fluid">
         <div class="page-card">
-            <h3>📊 آمار و گزارش‌ها</h3>
+            <h3>آمار و گزارش‌ها</h3>
 
             <!-- ================= بخش ۱: فروش محصولات ================= -->
             <h4>۱) فروش محصولات</h4>

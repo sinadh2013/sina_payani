@@ -336,7 +336,7 @@
             </div>
 
             <div class="sections-list-header">
-                <h4>ترتیب بخش‌ها (بکِش و جابه‌جا کن)</h4>
+                <h3>ترتیب بخش‌ها</h3>
                 <asp:Button ID="ButtonSaveOrder" runat="server" CssClass="btn btn-save-order" Text="ذخیره ترتیب" OnClick="ButtonSaveOrder_Click" OnClientClick="updateOrderHiddenField();" />
             </div>
 
