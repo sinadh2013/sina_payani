@@ -1,0 +1,272 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeFile="adminMaster.master.cs" Inherits="admin_adminMaster" %>
+
+<!DOCTYPE html>
+
+<html>
+<head runat="server">
+    <title></title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="../css/bootstrap.css" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <script src="../js/jquery.js"></script>
+    <script src="../js/bootstrap.js"></script>
+    <style>
+        * {
+            font-family: 'Vazirmatn', Tahoma, Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f4f5f7;
+        }
+
+        .navbar-inverse {
+            background-color: #1c1c1c;
+            border: none;
+            border-radius: 0;
+            margin-bottom: 0;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.15);
+        }
+
+            .navbar-inverse .container-fluid {
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                flex-wrap: wrap;
+                padding-top: 10px;
+                padding-bottom: 10px;
+            }
+
+        .navbar-brand {
+            float: none;
+            font-weight: 800;
+            font-size: 24px;
+            color: #D4AF37 !important;
+            letter-spacing: 0.5px;
+        }
+
+        .navbar-header {
+            float: none;
+        }
+
+        .nav-btn-home {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background-color: #D4AF37;
+            color: #1c1c1c !important;
+            padding: 12px 28px;
+            border-radius: 24px;
+            font-size: 16px;
+            font-weight: 700;
+            text-decoration: none !important;
+            transition: all 0.2s ease;
+        }
+            .nav-btn-home:hover {
+                background-color: #fff;
+                color: #1c1c1c !important;
+            }
+
+        .navbar-actions {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .nav-btn-user {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background-color: transparent;
+            color: #D4AF37 !important;
+            border: 2px solid #D4AF37;
+            padding: 10px 26px;
+            border-radius: 24px;
+            font-size: 16px;
+            font-weight: 700;
+            text-decoration: none !important;
+            transition: all 0.2s ease;
+        }
+            .nav-btn-user:hover {
+                background-color: #D4AF37;
+                color: #1c1c1c !important;
+            }
+
+        /* ===== دکمه‌ی شناور باز کردن ابزارها (سمت چپ صفحه) ===== */
+        .tools-open-btn {
+            position: fixed;
+            top: 50%;
+            left: 0;
+            transform: translateY(-50%);
+            z-index: 1040;
+            background-color: #D4AF37;
+            color: #1c1c1c;
+            border: none;
+            padding: 22px 12px;
+            border-radius: 0 14px 14px 0;
+            font-size: 22px;
+            font-weight: 800;
+            box-shadow: 3px 0 12px rgba(0,0,0,0.2);
+            cursor: pointer;
+            transition: padding 0.2s ease, background-color 0.2s ease;
+        }
+            .tools-open-btn:hover {
+                background-color: #fff;
+                padding-left: 20px;
+            }
+
+        /* ===== پنل کشویی ابزارها ===== */
+        .tools-overlay {
+            position: fixed;
+            inset: 0;
+            background: rgba(0,0,0,0.45);
+            z-index: 1049;
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 0.25s ease;
+        }
+            .tools-overlay.open {
+                opacity: 1;
+                pointer-events: auto;
+            }
+
+        .tools-panel {
+            position: fixed;
+            top: 0;
+            left: 0;
+            height: 100vh;
+            width: 340px;
+            max-width: 85vw;
+            background: #fff;
+            z-index: 1050;
+            box-shadow: 4px 0 24px rgba(0,0,0,0.25);
+            transform: translateX(-105%);
+            transition: transform 0.28s ease;
+            display: flex;
+            flex-direction: column;
+        }
+            .tools-panel.open {
+                transform: translateX(0);
+            }
+
+        .tools-panel-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 20px 22px;
+            background: #1c1c1c;
+            flex-shrink: 0;
+        }
+            .tools-panel-header h4 {
+                color: #D4AF37;
+                font-weight: 800;
+                font-size: 18px;
+                margin: 0;
+            }
+
+        .tools-close-btn {
+            background: transparent;
+            border: none;
+            color: #fff;
+            font-size: 26px;
+            line-height: 1;
+            cursor: pointer;
+        }
+            .tools-close-btn:hover {
+                color: #D4AF37;
+            }
+
+        .tools-panel-body {
+            padding: 18px;
+            overflow-y: auto;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .tool-btn {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            background-color: #f6f6f6;
+            color: #222 !important;
+            border: 1px solid #ececec;
+            padding: 16px 18px;
+            border-radius: 14px;
+            font-size: 15.5px;
+            font-weight: 700;
+            text-decoration: none !important;
+            transition: all 0.18s ease;
+        }
+            .tool-btn:hover {
+                background-color: #222;
+                color: #D4AF37 !important;
+                border-color: #222;
+            }
+    </style>
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body>
+    <form id="form1" runat="server">
+        <nav class="navbar navbar-inverse">
+            <div class="container-fluid">
+                <div class="navbar-header">
+                    <a class="navbar-brand" href="Default.aspx">sinadhAdmin</a>
+                </div>
+                <div class="navbar-actions">
+                    <a class="nav-btn-home" href="Default.aspx">🏠 خانه</a>
+                    <a class="nav-btn-user" href="../uzersSina/Default.aspx">🛍 بخش کاربری</a>
+                </div>
+            </div>
+        </nav>
+
+        <button type="button" class="tools-open-btn" onclick="toggleToolsPanel(true)">☰</button>
+
+        <div class="tools-overlay" id="toolsOverlay" onclick="toggleToolsPanel(false)"></div>
+
+        <div class="tools-panel" id="toolsPanel">
+            <div class="tools-panel-header">
+                <h4>ابزارهای مدیریت</h4>
+                <button type="button" class="tools-close-btn" onclick="toggleToolsPanel(false)">×</button>
+            </div>
+            <div class="tools-panel-body">
+                <a class="tool-btn" href="brands.aspx">🏷 مدیریت برند و محصولات</a>
+                <a class="tool-btn" href="pinnedProductsAdmin.aspx">📌 محصولات پین‌شده</a>
+                <a class="tool-btn" href="priceSourcesAdmin.aspx">💱 منابع قیمت</a>
+                <a class="tool-btn" href="createUzer.aspx">➕ اضافه کردن کاربر</a>
+                <a class="tool-btn" href="Alluzers.aspx">👥 تمامی کاربران</a>
+                <a class="tool-btn" href="login.aspx">🔑 ورود کاربر</a>
+                <a class="tool-btn" href="addRole.aspx">🛡 ساخت رول</a>
+                <a class="tool-btn" href="roleEditing.aspx">⚙ مدیریت رول‌ها</a>
+                <a class="tool-btn" href="userProfilesAdmin.aspx">📇 پروفایل کاربران</a>
+                <a class="tool-btn" href="addressesAdmin.aspx">📍 مکان‌های کاربران</a>
+                <a class="tool-btn" href="customFieldsAdmin.aspx">🧩 فیلدهای دلخواه پروفایل</a>
+                <a class="tool-btn" href="ordersAdmin.aspx">🧾 سفارش‌ها</a>
+                <a class="tool-btn" href="bannersAdmin.aspx">🖼 بنر</a>
+                <a class="tool-btn" href="siteSettingsAdmin.aspx">✏ ادیت هدر و فوتر</a>
+                <a class="tool-btn" href="homeSectionsAdmin.aspx">🏗 ادیت صفحه‌ی اصلی</a>
+                <a class="tool-btn" href="statsAdmin.aspx">📊 آمار و گزارش‌ها</a>
+            </div>
+        </div>
+
+        <div>
+            <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+            </asp:ContentPlaceHolder>
+        </div>
+    </form>
+
+    <script type="text/javascript">
+        function toggleToolsPanel(open) {
+            var panel = document.getElementById('toolsPanel');
+            var overlay = document.getElementById('toolsOverlay');
+            if (open) {
+                panel.classList.add('open');
+                overlay.classList.add('open');
+            } else {
+                panel.classList.remove('open');
+                overlay.classList.remove('open');
+            }
+        }
+    </script>
+</body>
+</html>
