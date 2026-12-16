@@ -32,7 +32,7 @@
             <h4>۱) فروش محصولات</h4>
 
             <div class="subsection">
-                <div class="subsection-title">🔷 کلی (همه‌ی محصولات)</div>
+                <div class="subsection-title"> کلی (همه‌ی محصولات)</div>
 
                 <div class="stat-numbers">
                     <div class="stat-box"><div class="stat-label">فروش امروز</div><div class="stat-value"><asp:Literal ID="LiteralOverallToday" runat="server" /></div></div>
@@ -56,7 +56,7 @@
             </div>
 
             <div class="subsection">
-                <div class="subsection-title">🔷 یک محصول خاص</div>
+                <div class="subsection-title">یک محصول خاص</div>
 
                 <div class="picker-row">
                     <label>محصول:</label>
