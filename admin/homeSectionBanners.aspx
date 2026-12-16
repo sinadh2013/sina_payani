@@ -342,7 +342,6 @@
     <div id="cropOverlay" class="crop-modal-overlay">
         <div class="crop-modal-box">
             <h4>برش تصویر بنر</h4>
-            <p class="crop-hint">کادر طلایی رو جابه‌جا یا بزرگ/کوچیک کن؛ نسبتش قفله، خروجی همیشه دقیقاً سایز مجاز هر تک‌عکس می‌شه.</p>
             <div class="crop-image-wrapper" id="cropWrapper"><img id="cropTargetImg" src="" alt="" /></div>
             <div class="crop-modal-buttons">
                 <button type="button" id="btnConfirmCrop" class="btn-confirm-crop">تایید برش</button>

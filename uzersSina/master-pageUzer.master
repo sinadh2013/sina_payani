@@ -585,11 +585,11 @@
 
         <div class="category-strip-wrap">
             <div class="category-strip">
-                <a href="Default.aspx" class="active-cat"><span class="cat-icon">🏠</span> خانه</a>
+                <a href="Default.aspx" class="active-cat"><span class="cat-icon"></span> خانه</a>
                 <asp:Repeater ID="RepeaterBrands" runat="server" DataSourceID="SqlDataSourceBrandsMenu">
                     <ItemTemplate>
                         <a href='<%# ResolveUrl("~/uzersSina/mahsoolatUser.aspx?brandId=" + Eval("id")) %>'>
-                            <span class="cat-icon">🏷</span> <%# Eval("barndName") %>
+                            <span class="cat-icon"></span> <%# Eval("barndName") %>
                         </a>
                     </ItemTemplate>
                 </asp:Repeater>
@@ -897,7 +897,7 @@
         <div class="ai-chat-panel" id="aiChatPanel">
             <div class="ai-chat-header">
                 <div>
-                    <b>🤖 دستیار خرید</b>
+                    <b> دستیار خرید</b>
                     <small>بگو دنبال چی می‌گردی</small>
                 </div>
                 <button type="button" class="ai-chat-close" onclick="toggleAiChat()">×</button>

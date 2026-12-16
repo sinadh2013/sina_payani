@@ -247,19 +247,16 @@
                     <asp:Label ID="LabelEditingBadge" runat="server" CssClass="editing-badge" Text="در حال ویرایش" Visible="false"></asp:Label>
                 </h4>
 
-                <div class="type-hint-box">
-                    راهنما: «ردیف افقی محصولات» یه ردیف کارت مثل «پیشنهاد ویژه»ست. «ردیف برندها» دایره‌های برند رو نشون می‌ده. «بنر» یه یا چند عکس با سایز دلخواه خودته. «متن ساده» فقط یه تیتر و توضیح متنیه، بدون نیاز به کد.
-                </div>
 
                 <div class="form-row">
                     <div class="form-field">
                         <label>نوع/شکل بخش</label>
                         <asp:DropDownList ID="DropDownSectionType" runat="server" onchange="toggleSectionFields();" AutoPostBack="false">
-                            <asp:ListItem Text="🖼 بنر (یک یا چند عکس، با سایز دلخواه)" Value="Banner" />
-                            <asp:ListItem Text="🛒 ردیف افقی محصولات" Value="ProductRow" />
-                            <asp:ListItem Text="🏷 ردیف دایره‌ای برندها" Value="BrandsRow" />
-                            <asp:ListItem Text="📝 متن ساده (تیتر + توضیح)" Value="TextBlock" />
-                            <asp:ListItem Text="⚙ بلوک سفارشی (HTML دلخواه - برای افراد حرفه‌ای)" Value="CustomHtml" />
+                            <asp:ListItem Text=" بنر)" Value="Banner" />
+                            <asp:ListItem Text=" ردیف افقی محصولات" Value="ProductRow" />
+                            <asp:ListItem Text="ردیف دایره‌ای برندها" Value="BrandsRow" />
+                            <asp:ListItem Text=" متن ساده )" Value="TextBlock" />
+                            <asp:ListItem Text=" بلوک سفارشی (HTML دلخواه - برای افراد حرفه‌ای)" Value="CustomHtml" />
                         </asp:DropDownList>
                     </div>
                 </div>
@@ -314,7 +311,6 @@
                                     <asp:ListItem Text="3 (کنار هم، ثابت)" Value="3" />
                                     <asp:ListItem Text="4 (کنار هم، ثابت)" Value="4" />
                                 </asp:DropDownList>
-                                <span class="form-help">اگه ۱ رو انتخاب کنی، بنرها مثل قبل به‌صورت اسلایدر می‌چرخن. اگه ۲ تا ۴ رو انتخاب کنی، اون‌تعداد بنر کنار هم و بدون چرخش نشون داده می‌شن (دقیقاً مثل نمونه‌هایی که فرستادی).</span>
                             </div>
                         </div>
                     </div>
@@ -341,7 +337,7 @@
 
             <div class="sections-list-header">
                 <h4>ترتیب بخش‌ها (بکِش و جابه‌جا کن)</h4>
-                <asp:Button ID="ButtonSaveOrder" runat="server" CssClass="btn btn-save-order" Text="💾 ذخیره ترتیب" OnClick="ButtonSaveOrder_Click" OnClientClick="updateOrderHiddenField();" />
+                <asp:Button ID="ButtonSaveOrder" runat="server" CssClass="btn btn-save-order" Text="ذخیره ترتیب" OnClick="ButtonSaveOrder_Click" OnClientClick="updateOrderHiddenField();" />
             </div>
 
             <input type="hidden" id="HiddenFieldOrder" runat="server" />
@@ -359,7 +355,7 @@
                             <div class="section-row-actions">
                                 <asp:HyperLink runat="server" CssClass="btn-manage-images"
                                     NavigateUrl='<%# "~/admin/homeSectionBanners.aspx?sectionId=" + Eval("SectionId") %>'
-                                    Visible='<%# Eval("SectionType").ToString() == "Banner" %>'>🖼 مدیریت تصاویر</asp:HyperLink>
+                                    Visible='<%# Eval("SectionType").ToString() == "Banner" %>'>مدیریت تصاویر</asp:HyperLink>
 
                                 <asp:LinkButton runat="server" CssClass='<%# (bool)Eval("IsActive") ? "btn-toggle-active is-active" : "btn-toggle-active is-inactive" %>'
                                     CommandName="ToggleActive" CommandArgument='<%# Eval("SectionId") %>' CausesValidation="False">

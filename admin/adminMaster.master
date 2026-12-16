@@ -220,6 +220,7 @@
             </div>
         </nav>
 
+        <% if (!Request.AppRelativeCurrentExecutionFilePath.EndsWith("/admin/Default.aspx", StringComparison.OrdinalIgnoreCase)) { %>
         <button type="button" class="tools-open-btn" onclick="toggleToolsPanel(true)">☰</button>
 
         <div class="tools-overlay" id="toolsOverlay" onclick="toggleToolsPanel(false)"></div>
@@ -248,6 +249,7 @@
                 <a class="tool-btn" href="statsAdmin.aspx">📊 آمار و گزارش‌ها</a>
             </div>
         </div>
+        <% } %>
 
         <div>
             <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">

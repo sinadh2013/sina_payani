@@ -514,7 +514,7 @@
                 <h3>مدیریت بنرهای صفحه‌ی اصلی</h3>
             </div>
 
-            <div class="size-hint">⚠ سایز مجاز بنر دقیقاً <b>1200 × 400</b> پیکسل است. پسوند مجاز: JPG، JPEG، PNG، WEBP. اگه سایز عکست فرق داشته باشه، خودکار پنجره‌ی برش باز می‌شه.</div>
+            <div class="size-hint">سایز مجاز بنر دقیقاً <b>1200 × 400</b> پیکسل است. پسوند مجاز: JPG، JPEG، PNG، WEBP. اگه سایز عکست فرق داشته باشه، خودکار پنجره‌ی برش باز می‌شه.</div>
 
             <asp:Label ID="LabelMsg" runat="server" CssClass="msg-box" Visible="false"></asp:Label>
 
@@ -607,8 +607,7 @@
     <!-- ===== مودال برش با نسبت ثابت 1200:400 ===== -->
     <div id="cropOverlay" class="crop-modal-overlay">
         <div class="crop-modal-box">
-            <h4>برش تصویر بنر</h4>
-            <p class="crop-hint">کادر طلایی رو جابه‌جا یا بزرگ/کوچیک کن؛ نسبتش قفله روی 1200×400 پس خروجی همیشه دقیقاً همون سایز می‌شه.</p>
+            <h3>برش تصویر بنر</h3>
             <div class="crop-image-wrapper" id="cropWrapper">
                 <img id="cropTargetImg" src="" alt="" />
             </div>

@@ -124,7 +124,7 @@
         <div class="login-wrapper-user">
             <div class="login-brand-panel-user">
                 <h2>sina.dh</h2>
-                <p>به حساب کاربری‌ت وارد شو تا بتونی خرید کنی و سفارش‌هات رو پیگیری کنی.</p>
+                
             </div>
             <div class="login-form-panel-user">
                 <h3>ورود به حساب کاربری</h3>

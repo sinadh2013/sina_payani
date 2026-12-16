@@ -355,7 +355,7 @@
                             <EditItemTemplate>
                                 <asp:FileUpload ID="FileUploadBrandImage" runat="server" CssClass="brand-file-input" onchange="onBrandImageSelected(this);" />
                                 <span class="brand-image-hint">سایز نهایی همیشه ۵۰۰×۵۰۰ می‌شه؛ اگه سایزت فرق داشت، خودکار پنجره‌ی برش باز می‌شه.</span>
-                                <span class="brand-cropped-badge"><img src="" alt="" /> برش انجام شد ✔</span>
+                                <span class="brand-cropped-badge"><img src="" alt="" /> برش انجام شد </span>
                                 <input type="hidden" id="HiddenFieldCroppedBrandImage" runat="server" class="brand-cropped-data-field" />
                                 <asp:Label ID="Label_CurrentBrandImage" runat="server" Text='<%# Eval("BrandImage") %>' Visible="false"></asp:Label>
                             </EditItemTemplate>

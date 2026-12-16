@@ -126,7 +126,7 @@
         <div class="login-wrapper">
             <div class="login-brand-panel">
                 <h2>sina.dh</h2>
-                <p>برای دسترسی به پنل مدیریت، حساب کاربری جدید بساز.</p>
+                <h3>این صفحه برای نسخه های اولیه این سایت است و در حال حاضر فعالیت خاصی ندارد.</h3>
             </div>
             <div class="login-form-panel">
                 <h3>ایجاد کاربر جدید</h3>

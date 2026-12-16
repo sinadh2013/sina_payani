@@ -188,7 +188,7 @@
         <div class="login-wrapper">
             <div class="login-brand-panel">
                 <h2>sina.dh</h2>
-                <p>به پنل مدیریت خوش اومدی. برای ادامه وارد حساب کاربری‌ت شو.</p>
+                <h4>این صفحه برای نسخه های اولیه این سایت است و در حال حاضر فعالیت خاصی ندارد.</h4>
             </div>
             <div class="login-form-panel">
                 <h3>ورود به سیستم</h3>
